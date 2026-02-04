@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project: Dance Stories</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                    </svg>
+                </div>
+                <span class="logo-text">DANCE STORIES</span>
+            </div>
+            <div class="header-actions">
+                <button class="search-btn" aria-label="Search">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+                        <path d="M16 16L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <div class="avatar">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="Profile">
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1 class="hero-title">
+                Dance Stories<br>
+                <span class="highlight">Project</span>
+            </h1>
+            <p class="hero-description">
+                A curated exploration of what dance means to us. Real people, real bodies, sharing how they found their rhythm and what it means to move.
+            </p>
+        </section>
+
+        <!-- Dance Is Section -->
+        <section class="dance-is">
+            <div class="dance-is-content">
+                <span class="dance-is-static">Dance is…</span>
+                <span class="dance-is-word" id="rotatingWord">Freedom</span>
+            </div>
+        </section>
+
+        <!-- Featured Stories Section -->
+        <section class="featured-stories">
+            <div class="section-header">
+                <h2>Featured Stories</h2>
+                <a href="#" class="view-all">View all</a>
+            </div>
+
+            <div class="stories-grid">
+                <!-- Story Card 1 -->
+                <article class="story-card">
+                    <div class="video-card">
+                        <img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?w=400&h=500&fit=crop" alt="Marcus Chen performing contemporary dance">
+                        <div class="video-duration">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <span>1:24</span>
+                        </div>
+                        <div class="video-overlay"></div>
+                    </div>
+                    <div class="dancer-card">
+                        <div class="dancer-info">
+                            <h3>Marcus Chen</h3>
+                            <p>Contemporary • Los Angeles</p>
+                        </div>
+                        <a href="#" class="dancer-link" aria-label="Visit Marcus Chen's website">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Story Card 2 -->
+                <article class="story-card">
+                    <div class="video-card">
+                        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?w=400&h=500&fit=crop" alt="Aliya Johnson performing ballet">
+                        <div class="video-duration">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <span>2:47</span>
+                        </div>
+                        <div class="video-overlay"></div>
+                    </div>
+                    <div class="dancer-card">
+                        <div class="dancer-info">
+                            <h3>Aliya Johnson</h3>
+                            <p>Ballet • New York</p>
+                        </div>
+                        <a href="#" class="dancer-link" aria-label="Visit Aliya Johnson's website">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Story Card 3 -->
+                <article class="story-card">
+                    <div class="video-card">
+                        <img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?w=400&h=500&fit=crop" alt="Diego Rivera performing salsa">
+                        <div class="video-duration">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <span>3:15</span>
+                        </div>
+                        <div class="video-overlay"></div>
+                    </div>
+                    <div class="dancer-card">
+                        <div class="dancer-info">
+                            <h3>Diego Rivera</h3>
+                            <p>Salsa • Miami</p>
+                        </div>
+                        <a href="#" class="dancer-link" aria-label="Visit Diego Rivera's website">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Story Card 4 -->
+                <article class="story-card">
+                    <div class="video-card">
+                        <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=400&h=500&fit=crop" alt="Yuki Tanaka performing hip-hop">
+                        <div class="video-duration">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <span>2:08</span>
+                        </div>
+                        <div class="video-overlay"></div>
+                    </div>
+                    <div class="dancer-card">
+                        <div class="dancer-info">
+                            <h3>Yuki Tanaka</h3>
+                            <p>Hip-Hop • Tokyo</p>
+                        </div>
+                        <a href="#" class="dancer-link" aria-label="Visit Yuki Tanaka's website">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Story Card 5 -->
+                <article class="story-card">
+                    <div class="video-card">
+                        <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?w=400&h=500&fit=crop" alt="Sarah Williams performing modern dance">
+                        <div class="video-duration">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <span>4:32</span>
+                        </div>
+                        <div class="video-overlay"></div>
+                    </div>
+                    <div class="dancer-card">
+                        <div class="dancer-info">
+                            <h3>Sarah Williams</h3>
+                            <p>Modern • London</p>
+                        </div>
+                        <a href="#" class="dancer-link" aria-label="Visit Sarah Williams's website">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Story Card 6 -->
+                <article class="story-card">
+                    <div class="video-card">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&h=500&fit=crop" alt="Priya Sharma performing classical Indian dance">
+                        <div class="video-duration">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <span>3:58</span>
+                        </div>
+                        <div class="video-overlay"></div>
+                    </div>
+                    <div class="dancer-card">
+                        <div class="dancer-info">
+                            <h3>Priya Sharma</h3>
+                            <p>Bharatanatyam • Mumbai</p>
+                        </div>
+                        <a href="#" class="dancer-link" aria-label="Visit Priya Sharma's website">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="12" cy="12" r="4" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <span>DANCE STORIES</span>
+                </div>
+                <p class="footer-tagline">Every body has a story to tell.</p>
+                <div class="footer-links">
+                    <a href="#">About</a>
+                    <a href="#">Submit Your Story</a>
+                    <a href="#">Contact</a>
+                </div>
+                <p class="copyright">© 2026 Dance Stories Project. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
